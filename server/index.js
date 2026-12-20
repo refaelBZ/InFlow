@@ -4,9 +4,12 @@ const cors = require('cors');
 const connectDB = require('../server/db');
 const expenseRouter = require('./expense/expenseRouter');
 const incomeRouter = require('./income/incomeRouter');
+const userRouter = require('./user/userRouter');
+
 
 // התחבר למסד הנתונים
 connectDB();
+
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -18,6 +21,7 @@ app.use(cors());
 // Routes
 app.use('/', expenseRouter);
 app.use('/', incomeRouter);
+app.use('/', userRouter);
 
 
 // הרם את השרת

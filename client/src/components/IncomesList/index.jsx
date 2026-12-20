@@ -78,6 +78,7 @@ export default function IncomesList() {
               customer={income.customer}
               product={income.product}
               setIncomes={setIncomes}
+              productType={income.productType}
             />))}
         </ul>
       </div>
